@@ -75,6 +75,13 @@ Open `reports/adb_report.html` in your browser
 
 ---
 
+##Output
+<img width="1877" height="885" alt="Output1" src="https://github.com/user-attachments/assets/d3d400bb-abf3-4bac-96b7-725e28775acd" />
+
+<img width="1871" height="661" alt="Screenshot 2026-03-13 123938" src="https://github.com/user-attachments/assets/b761f7e0-2dae-48d6-be3e-7a7dcea40812" />
+
+---
+
 ## 👤 Author
 [Pavithra Nagineni] | [https://github.com/PavithraNagineni]
 "# Android-ADB-Automation-" 
